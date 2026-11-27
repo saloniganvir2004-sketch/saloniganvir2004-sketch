@@ -59,7 +59,7 @@ Education
 MSc – Artificial Intelligence & Data Analytics
 Amity University, Noida | 2025–2027
 
-BSc – Physics, Chemistry and Mathematics
+BSc – Physics, Computer Science and Mathematics
 Shri Shivaji Education Society Science College, Nagpur | 2022–2025
 
 ⸻
