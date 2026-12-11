@@ -1,96 +1,151 @@
-Saloni Ganvir
+<div align="center">
 
-Applied AI | Machine Learning | Generative AI | Data Analytics
+SALONI GANVIR
 
-MSc Artificial Intelligence & Data Analytics student focused on building practical, data-driven applications and intelligent systems.
+Artificial Intelligence & Machine Learning Engineer
 
-I work across the AI development lifecycle, from data preparation and model development to backend integration, evaluation, and application development.
+Generative AI · Deep Learning · NLP · Computer Vision · Cybersecurity · Data Analytics
 
-Currently interested in opportunities in AI Engineering, Machine Learning, Data Analytics, and Applied AI.
+Building intelligent applications and engineering practical solutions to complex problems.
+
+</div>
 
 ⸻
 
-Technical Expertise
+PROFESSIONAL PROFILE
 
-Programming: Python · SQL · Java · C · C++ · TypeScript
+MSc Artificial Intelligence & Data Analytics student with hands-on project experience spanning machine learning, generative AI, deep learning, cybersecurity analytics, and data-driven application development.
 
-Machine Learning: Scikit-learn · TensorFlow · Keras · Neural Networks
+My work focuses on engineering complete AI workflows—from data ingestion, preprocessing and feature engineering to model development, evaluation, retrieval systems, backend integration and interactive applications.
 
-Generative AI: RAG · LLM Integration · LangChain · LangGraph · Vector Search
+I am particularly interested in building efficient, explainable and reliable intelligent systems that address practical challenges across different domains.
 
-NLP: Text Classification · Multilingual NLP · Information Retrieval
+TECHNICAL EXPERTISE
 
-Computer Vision: CNNs · Image Classification · Model Explainability
+Domain	Technologies and Competencies
+Programming	Python, SQL, Java, C, C++, TypeScript
+Machine Learning	Scikit-learn, supervised learning, model evaluation, feature engineering
+Deep Learning	TensorFlow, Keras, PyTorch, neural networks, CNNs
+Generative AI	RAG, LLM integration, embeddings, vector search, LangChain, LangGraph
+Natural Language Processing	Text classification, multilingual NLP, information retrieval
+Computer Vision	Image classification, CNNs, Grad-CAM, image processing
+Data Analytics	Pandas, NumPy, Matplotlib, Power BI
+Backend Engineering	FastAPI, REST APIs, Streamlit
+Databases	PostgreSQL, MySQL, SQLite, Qdrant, Redis
+Infrastructure	Docker, Git, GitHub, Linux
 
-Data Analytics: Pandas · NumPy · Matplotlib · Power BI
+FEATURED ENGINEERING PROJECTS
 
-Backend Development: FastAPI · REST APIs · Streamlit
+01. EduNexus AI — Multilingual RAG-Based Learning Assistant
 
-Databases & Infrastructure: PostgreSQL · MySQL · SQLite · Qdrant · Redis · Docker
+An educational AI application designed to support document-based learning and multilingual question answering.
 
-Development Tools: Git · GitHub · Linux
-Selected Technical Work
+Technical focus: Retrieval-Augmented Generation, NLP, semantic search, OCR, embeddings, vector databases, FastAPI.
 
-AI Engineering & Generative AI
+View Repository
 
-* Multilingual Retrieval-Augmented Generation systems.
-* Document ingestion, processing, retrieval, and response generation.
-* Vector database integration and local-first AI architectures.
-* NLP-based information retrieval and verification.
+02. AEGISNET — Intelligent Network Security
+
+An AI-oriented network monitoring and security analysis project.
+
+Technical focus: Network intelligence, cybersecurity analytics, anomaly detection and Python-based engineering.
+
+View Repository
+
+03. DecisionTwin — Business Decision Intelligence
+
+A business intelligence project exploring data-driven decision support and predictive analytics.
+
+Technical focus: Machine learning, business analytics, data processing and decision modelling.
+
+View Repository
+
+04. GhostSignal — Predictive Maintenance Intelligence
+
+A predictive maintenance application exploring equipment failure prediction through machine learning.
+
+Technical focus: GANs, anomaly detection, Remaining Useful Life estimation, PyTorch and Streamlit.
+
+View Repository
+
+05. re-insight-ai — Binary Analysis and Security Research
+
+A security research project focused on analysing executable binaries and extracting meaningful security indicators.
+
+Technical focus: Static binary analysis, reverse engineering, Ghidra and LIEF.
+
+View Repository
+
+06. Ancient Knowledge Overlay
+
+A browser-based knowledge retrieval project designed around curated information sources and local-first retrieval.
+
+Technical focus: Browser extensions, NLP, embeddings, Qdrant and information retrieval.
+
+View Repository
+
+ADDITIONAL TECHNICAL WORK
 
 Machine Learning & Deep Learning
 
-* Neural-network-based classification.
-* Computer vision and medical image classification.
-* Model evaluation, feature engineering, and explainability.
-* Predictive analytics and data-driven decision support.
+* Brain Tumor MRI Classification using transfer learning.
+* Neural-network-based cardiovascular classification.
+* GAN-based image generation.
+* Feature engineering and predictive modelling.
 
-Cybersecurity & Intelligent Systems
+Cybersecurity
 
 * Machine-learning-based intrusion detection.
-* Static binary analysis and malware research workflows.
-* Security analytics and anomaly detection.
+* Static executable analysis.
+* Malware feature analysis and security research workflows.
 
-Business Intelligence & Analytics
+Data Analytics & Business Intelligence
 
-* Interactive analytics dashboards.
-* Predictive business decision-support systems.
-* Data processing and analytical pipelines.
+* Interactive analytical dashboards.
+* Business decision-support applications.
+* Data processing and predictive analytics pipelines.
 
-Professional Experience
+PROFESSIONAL EXPERIENCE
 
 Industrial Intern — Applied AI & RAG Engineering
 Trufinixx Private Limited, Pune
 
-Worked on an educational AI application involving:
+Contributed to an educational AI application involving:
 
-* Retrieval-Augmented Generation architecture.
+* Retrieval-Augmented Generation workflows.
 * Backend API development.
 * Document ingestion and processing.
 * Multilingual information processing.
-* Vector databases and LLM integration.
+* Vector database integration and LLM-based functionality.
 
-Education
+EDUCATION
 
-MSc — Artificial Intelligence & Data Analytics
+Master of Science — Artificial Intelligence & Data Analytics
 Amity University, Noida | 2025–2027
 
-BSc — Physics, Computer Science & Mathematics
+Bachelor of Science — Physics, Computer Science & Mathematics
 Shri Shivaji Education Society Science College, Nagpur | 2022–2025
 
-Current Focus
+ENGINEERING APPROACH
 
-* Developing reliable AI-powered applications.
-* Improving machine-learning evaluation and explainability.
-* Building efficient local-first RAG systems.
-* Strengthening software engineering and deployment practices.
-* Applying AI and analytics to practical problems.
+* Build complete workflows rather than isolated demonstrations.
+* Prioritise reproducible experiments and meaningful model evaluation.
+* Prefer efficient, storage-conscious and local-first architectures where appropriate.
+* Apply explainability and validation when developing predictive systems.
+* Focus on practical problem-solving and maintainable software.
 
-Connect
+CONTACT
 
-* Email: saloniganvir2004@gmail.com
+Saloni Ganvir
+
+* LinkedIn: linkedin.com/in/saloni-ganvir-sg017
 * GitHub: github.com/saloniganvir2004-sketch
+* Email: saloniganvir2004@gmail.com
 
 ⸻
 
-Building practical AI systems through experimentation, engineering, and continuous learning.
+<div align="center">
+
+Engineering intelligent systems through machine learning, research and practical application.
+
+</div>
