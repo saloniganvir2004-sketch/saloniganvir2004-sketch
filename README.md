@@ -12,17 +12,23 @@ Currently interested in opportunities in AI Engineering, Machine Learning, Data 
 
 Technical Expertise
 
-Area	Technologies and Skills
-Programming	Python, SQL, Java, C, C++, TypeScript
-Machine Learning	Scikit-learn, TensorFlow, Keras, Neural Networks
-Generative AI	RAG, LLM Integration, LangChain, LangGraph
-NLP	Text Classification, Multilingual NLP, Information Retrieval
-Computer Vision	CNNs, Image Classification, Model Explainability
-Data Analytics	Pandas, NumPy, Matplotlib, Power BI
-Backend Development	FastAPI, REST APIs, Streamlit
-Databases & Infrastructure	PostgreSQL, MySQL, SQLite, Qdrant, Redis, Docker
-Development Tools	Git, GitHub, Linux
+Programming: Python · SQL · Java · C · C++ · TypeScript
 
+Machine Learning: Scikit-learn · TensorFlow · Keras · Neural Networks
+
+Generative AI: RAG · LLM Integration · LangChain · LangGraph · Vector Search
+
+NLP: Text Classification · Multilingual NLP · Information Retrieval
+
+Computer Vision: CNNs · Image Classification · Model Explainability
+
+Data Analytics: Pandas · NumPy · Matplotlib · Power BI
+
+Backend Development: FastAPI · REST APIs · Streamlit
+
+Databases & Infrastructure: PostgreSQL · MySQL · SQLite · Qdrant · Redis · Docker
+
+Development Tools: Git · GitHub · Linux
 Selected Technical Work
 
 AI Engineering & Generative AI
